@@ -1,0 +1,157 @@
+/* TechFest 2026 - shared style for all pages */
+:root {
+  --navy: #0f1b3d;
+  --blue: #003cbe;
+  --accent: #f59e0b;
+  --light: #f4f6fb;
+  --text: #1c2333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--light);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--navy);
+  color: #fff;
+  padding: 0 24px;
+}
+
+header .bar {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+header .logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  padding: 16px 0;
+}
+
+header .logo span { color: var(--accent); }
+
+nav a {
+  color: #cfd8f6;
+  text-decoration: none;
+  padding: 18px 12px;
+  display: inline-block;
+}
+
+nav a:hover,
+nav a.active {
+  color: #fff;
+  border-bottom: 3px solid var(--accent);
+}
+
+.hero {
+  background:var(--blue);
+  color: #fff;
+  text-align: center;
+  padding: 72px 24px;
+}
+
+.hero h1 { margin: 0 0 8px; font-size: 2.6rem; }
+.hero p { margin: 4px 0; font-size: 1.15rem; }
+.hero .slogan { color: var(--accent); font-weight: 600; font-size: 1.3rem; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+h2 { color: var(--navy); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 0px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(15, 27, 61, 0.08);
+  border-top: 2px solid var(--blue);
+}
+
+.card h3 { margin-top: 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td { padding: 12px 14px; text-align: left; }
+th { background: var(--navy); color: #fff; }
+tr:nth-child(even) td { background: #eef2fb; }
+
+form {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+  max-width: 520px;
+  box-shadow: 0 2px 8px rgba(15, 27, 61, 0.08);
+}
+
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b8c2dc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 18px;
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover { background: #1d4ed8; }
+
+.note { font-size: 0.9rem; color: #5a6585; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.gallery figure { margin: 0; }
+
+.gallery .pic {
+  height: 130px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 2.2rem;
+}
+
+.gallery figcaption { margin-top: 6px; font-size: 0.9rem; color: #5a6585; }
