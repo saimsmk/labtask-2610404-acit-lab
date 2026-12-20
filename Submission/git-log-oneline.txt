@@ -1,0 +1,4 @@
+569c5e5 Add footer to all pages (AI-assisted)
+674a4f3 Add README, written with AI and checked by me
+5805541 Extend slogan
+d0a5f53 Add first version of TechFest 2026 website

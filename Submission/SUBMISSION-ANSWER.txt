@@ -1,0 +1,31 @@
+TASK 8 - TECHFEST 2026 ON GITHUB  (paste these into Google Classroom)
+=====================================================================
+
+1) Repository address
+   https://github.com/YOUR-GITHUB-USERNAME/techfest-YOURROLLNUMBER
+   (fill in after you push - see HOW-TO-PUSH.txt)
+
+2) Website address (GitHub Pages)
+   https://YOUR-GITHUB-USERNAME.github.io/techfest-YOURROLLNUMBER/
+
+3) Text of the AI prompt used for the README (Role + Task + Context + Format)
+
+You are a helper in a school computer lab. Write a short README.md for TechFest 2026, a fictional website made for lab practice. It has four pages: Home, Events, Register and Media. Do not invent dates, fees, phone numbers or e-mail addresses. Format: a title, two sentences about the site, and a bullet list of the four pages.
+
+   Role    : "You are a helper in a school computer lab."
+   Task    : "Write a short README.md for TechFest 2026"
+   Context : fictional website, four pages (Home, Events, Register, Media),
+             do not invent dates, fees, phone numbers or e-mail addresses
+   Format  : a title, two sentences, a bullet list of the four pages
+
+4) Screenshot of  git log --oneline
+   Take it yourself in Git Bash after step 3 of HOW-TO-PUSH.txt
+   (a reference render of the output is in this folder).
+
+   Commits (4):
+     Add first version of TechFest 2026 website
+     Extend slogan
+     Add README, written with AI and checked by me
+     Add footer to all pages (AI-assisted)
+
+Never submit a password.

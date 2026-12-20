@@ -1,0 +1,52 @@
+diff --git a/events.html b/events.html
+index e48de82..af15e53 100644
+--- a/events.html
++++ b/events.html
+@@ -60,5 +60,8 @@
+       </tbody>
+     </table>
+   </main>
++  <footer style="background:#0f1b3d;color:#cfd8f6;text-align:center;padding:20px 24px;font-size:0.9rem;">
++    TechFest 2026 - fictional site for lab practice.
++  </footer>
+ </body>
+ </html>
+diff --git a/index.html b/index.html
+index 32c5e30..ef1e664 100644
+--- a/index.html
++++ b/index.html
+@@ -48,5 +48,8 @@
+       </div>
+     </div>
+   </main>
++  <footer style="background:#0f1b3d;color:#cfd8f6;text-align:center;padding:20px 24px;font-size:0.9rem;">
++    TechFest 2026 - fictional site for lab practice.
++  </footer>
+ </body>
+ </html>
+diff --git a/media.html b/media.html
+index 2ab1413..135fdf6 100644
+--- a/media.html
++++ b/media.html
+@@ -42,5 +42,8 @@
+       </figure>
+     </div>
+   </main>
++  <footer style="background:#0f1b3d;color:#cfd8f6;text-align:center;padding:20px 24px;font-size:0.9rem;">
++    TechFest 2026 - fictional site for lab practice.
++  </footer>
+ </body>
+ </html>
+diff --git a/register.html b/register.html
+index 191d5bb..c7f4420 100644
+--- a/register.html
++++ b/register.html
+@@ -43,5 +43,8 @@
+       <button type="submit">Register</button>
+     </form>
+   </main>
++  <footer style="background:#0f1b3d;color:#cfd8f6;text-align:center;padding:20px 24px;font-size:0.9rem;">
++    TechFest 2026 - fictional site for lab practice.
++  </footer>
+ </body>
+ </html>

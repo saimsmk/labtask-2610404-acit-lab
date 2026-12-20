@@ -1,0 +1,1 @@
+You are a helper in a school computer lab. Write a short README.md for TechFest 2026, a fictional website made for lab practice. It has four pages: Home, Events, Register and Media. Do not invent dates, fees, phone numbers or e-mail addresses. Format: a title, two sentences about the site, and a bullet list of the four pages.
